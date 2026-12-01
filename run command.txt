@@ -1,0 +1,15 @@
+//untuk menjalankan approve-heal setelah di review (TS itu versi lama)
+npx ts-node src/approve-heal.ts
+
+
+//untuk menjalankan test dengan mode auto-heal tanpa persetujuan(Auto-Recode)
+HEAL_MODE=apply npx playwright test
+
+//version update dari approve-heal yang lebih baru
+node --experimental-strip-types src/approve-heal.ts
+
+//update dari node version lama maksa untuk run-heal automatis pertama kali kalau nggak bisa di run(ketemu error package) 
+npm install -D tsx .\node_modules\.bin\tsx src/approve-heal.ts
+
+//approve langsung, (kondisi jika skriptnya sudah di modif di package.json)
+npm run heal:approve

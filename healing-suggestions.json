@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "filePath": "D:\\personalproject\\playwright-test\\tests\\login-heal.spec.ts",
+    "relativeFile": "tests\\login-heal.spec.ts",
+    "lineNumber": 12,
+    "oldSelector": "input#username879234ijhfdsa",
+    "newLocatorRaw": "page.locator('input#username')",
+    "cleanReplacement": "input#username",
+    "confidence": 0.9,
+    "reason": "The locator 'input#username' matches the 'input' element with the id 'username' in the DOM, which is the intended action of filling the username field.",
+    "originalLinePreview": "await healPage.fill('input#username879234ijhfdsa', 'tomsmith');",
+    "suggestedLinePreview": "await healPage.fill('input#username', 'tomsmith');",
+    "timestamp": "2026-11-30T16:04:09.792Z"
+  },
+  {
+    "filePath": "D:\\personalproject\\playwright-test\\tests\\login-heal.spec.ts",
+    "relativeFile": "tests\\login-heal.spec.ts",
+    "lineNumber": 13,
+    "oldSelector": "input#password2347812409\"]",
+    "newLocatorRaw": "page.locator('input#password')",
+    "cleanReplacement": "input#password",
+    "confidence": 0.9,
+    "reason": "The locator 'input#password' matches the 'password' input field in the DOM, which is the intended action of filling the password field.",
+    "originalLinePreview": "await healPage.fill('input#password2347812409\"]', 'SuperSecretPassword!');",
+    "suggestedLinePreview": "await healPage.fill('input#password', 'SuperSecretPassword!');",
+    "timestamp": "2026-11-30T16:04:13.409Z"
+  }
+]
